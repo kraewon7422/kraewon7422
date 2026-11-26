@@ -16,8 +16,7 @@ bench data — then worked backwards from d·g coefficients to design the materi
 composition. Complete with simulations and an actual research log containing pros and cons.
 
 **[swarm-sim](https://github.com/kraewon7422/swarm-sim)** · [▶ live demo](https://kraewon7422.github.io/swarm-sim/)
-Swarm robots mapping a space together, in your browser. Swarm-SLAM concepts
-+ Boids flocking + connectivity constraints, no install needed.
+Swarm robots mapping a space together, in your browser. Swarm-SLAM concepts. Boids flocking + connectivity constraints, no install needed.
 
 **[double-descent-grokking-lab](https://github.com/kraewon7422/double-descent-grokking-lab)** · [▶ live demo](https://kraewon7422.github.io/double-descent-grokking-lab/)
 The textbook bias–variance U-curve breaks sometimes. This one lets you watch
@@ -39,7 +38,7 @@ int main() {
     std::cout << "==========================================================" << std::endl;
     std::cout << " [My Tech Stack & Vision] " << std::endl;
     std::cout << "==========================================================" << std::endl;
-    std::cout << " 💻 Languages :: Python, Java, C++, Assembly" << std::endl;
+    std::cout << " 💻 Languages :: Python, Java, C++, SQL, Assembly" << std::endl;
     std::cout << " 🛠️ Tools     :: Cloudflare, Git, Supabase" << std::endl;
     std::cout << " 🎯 Objective :: Full-Stack Developer (Focused on Backend & Server)" << std::endl;
     std::cout << "==========================================================" << std::endl;
