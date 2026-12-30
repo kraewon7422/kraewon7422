@@ -10,24 +10,25 @@ I wish to become a full-stack dev!
 
 ### 🔬 things I've built
 
-**[piezo_hafs_108](https://github.com/kraewon7422/piezo_hafs_108)**
-Measured what a piezo disc *actually* outputs — Arduino waveform capture, real
-bench data — then worked backwards from d·g coefficients to design the material
-composition. Complete with simulations and an actual research log containing pros and cons.
-
-**[swarm-sim](https://github.com/kraewon7422/swarm-sim)** · [▶ live demo](https://kraewon7422.github.io/swarm-sim/)
-Swarm robots mapping a space together, in your browser. Swarm-SLAM concepts. Boids flocking + connectivity constraints, no install needed.
-
-**[double-descent-grokking-lab](https://github.com/kraewon7422/double-descent-grokking-lab)** · [▶ live demo](https://kraewon7422.github.io/double-descent-grokking-lab/)
-The textbook bias–variance U-curve breaks sometimes. This one lets you watch
-it break — double descent and grokking, simulated numerically in one HTML file.
+**[hwp-cli](https://github.com/kraewon7422/hwp-cli)**
+Read, search, edit and export Hangul (.hwp/.hwpx) documents from the terminal.
+Built so AI agents can work with the file format every Korean school and office runs on.
 
 **[samsung-notes-mcp](https://github.com/kraewon7422/samsung-notes-mcp)**
 An MCP server so Claude can read my handwritten Samsung Notes. Read-only,
 runs entirely on my own PC. Built it because I was tired of retyping things.
 
-**[protein-origami](https://github.com/kraewon7422/protein-origami)** · [▶ live](https://kraewon7422.github.io/protein-origami/protein-origami.html)
-A game of folding proteins together with your own creative mind. Put the hydrophobic dots together to get the protein more stable.
+**[sketchlab](https://github.com/kraewon7422/sketchlab)** · [▶ live demo](https://kraewon7422.github.io/sketchlab/)
+Sketch a rough math figure with a pen and get a clean, textbook-quality shape back in place.
+Made for taking notes on a tablet.
+
+**[filebox](https://github.com/kraewon7422/filebox)** · [▶ live demo](https://kraewon7422.github.io/filebox/)
+A file toolbox that runs entirely in the browser: unpacks ALZ/EGG archives, turns HWP and
+Office files into PDF, Korean OCR, redaction. Files never leave your device.
+
+**[note-capture](https://github.com/kraewon7422/note-capture)**
+An Android app with one floating button next to Samsung Notes. It captures the app beside it,
+crops by hand or with AI, takes long scrolling shots, and drops the result straight into your note.
 
 <br>
 
